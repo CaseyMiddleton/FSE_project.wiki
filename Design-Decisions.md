@@ -1,1 +1,1 @@
-text
+The team has decided to use Python for the backend of the application using the Django framework. We have decided that we want a user to be able to input one or two search queries as well as input an AND or OR choice that will perform a corresponding boolean operation on the two search terms if multiple terms are specified.
