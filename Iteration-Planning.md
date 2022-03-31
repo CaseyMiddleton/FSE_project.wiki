@@ -23,4 +23,10 @@ Based on how we have scored our stories and tasks, we have 20 points worth of wo
 
 ### Iteration Burndown Charts
 
-link to chart
+Week 1: 
+
+![Week 1 Burndown](https://github.com/CaseyMiddleton/FSE_project/blob/main/images/Week1_Burndown.png) 
+
+High-level planning Gantt Chart:
+
+![Week 1 Burndown](https://github.com/CaseyMiddleton/FSE_project/blob/main/images/ScraPy%20Gantt%20Chart%20(16Mar).png)
