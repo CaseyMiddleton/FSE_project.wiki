@@ -9,4 +9,6 @@ Frontend: HTML/CSS
 
 Backend: Python/Django, Twitter API
 
+Testing: pytest
+
 Database: Docker
