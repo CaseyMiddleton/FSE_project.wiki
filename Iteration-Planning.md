@@ -16,10 +16,10 @@ Based on how we have scored our stories and tasks, we have 20 points worth of wo
 
 | Iteration | Velocity Planned | Velocity Achieved | Notes |
 | --- | --- | --- | --- |
-| 1 | 5 | TBD |  |
-| 2 | 5 |  |  |
-| 3 | 5 |  |  |
-| 4 | 5 |  |  |
+| 1 | 8 | 9 | Making Heroku webpage took significantly longer than anticipated |
+| 2 | 8 | 19 | The Twitter API took a lot of time to solidify and figure out |
+| 3 | 8 |  |  |
+| 4 | 8 |  |  |
 
 ### Iteration Burndown Charts
 
