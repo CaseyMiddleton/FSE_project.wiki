@@ -17,15 +17,19 @@ Based on how we have scored our stories and tasks, we have 20 points worth of wo
 | Iteration | Velocity Planned | Velocity Achieved | Notes |
 | --- | --- | --- | --- |
 | 1 | 5 | TBD |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
+| 2 | 5 |  |  |
+| 3 | 5 |  |  |
+| 4 | 5 |  |  |
 
 ### Iteration Burndown Charts
 
 Week 1: 
 
 ![Week 1 Burndown](https://github.com/CaseyMiddleton/FSE_project/blob/main/images/Week1_Burndown.png) 
+
+Week 2: 
+
+![Week 2 Burndown](https://github.com/CaseyMiddleton/FSE_project/blob/main/images/burndown_week6.png) 
 
 High-level planning Gantt Chart:
 
