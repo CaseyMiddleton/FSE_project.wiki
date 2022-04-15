@@ -10,10 +10,13 @@ Work has been distributed by 1 team member completing the essay each week and th
 Figured out Twitter API, how to make API calls, made a python script to format query terms, send request to Twitter API, and receive and parse the response from the API along with unit tests for all of these python functions.
 
 ### Katie
-Working on the initial backend of site, lots of work on Django end of the site.
+Initialized and setup Django link to Heroku. Performed all Django trouble-shooting to ensure website functions. Linked python Twitter API calls into django and website architecture. 
 
 ### Nick
-Working on the initial backend of site, lots of work on Django end of the site.
+Initialized and setup Django link to Heroku. Performed all Django trouble-shooting to ensure website functions. Linked python Twitter API calls into django and website architecture. 
 
 ### Ponder
-Made the gantt chart, helped create user stories, developed initial html homepage and file architecture, developed more of frontend homepage, integrated pytest into repo, added automatic GitHub Action workflow that builds and tests the application, created tests, helped update wiki
+Made the gantt chart, developed initial html homepage and file architecture, developing front end setup, integrated pytest into repo, added automatic GitHub Action workflow that builds and tests the application.
+
+### All 
+Creating user stories, updating wiki
