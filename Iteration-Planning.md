@@ -31,6 +31,9 @@ Week 2:
 
 ![Week 2 Burndown](https://github.com/CaseyMiddleton/FSE_project/blob/main/images/burndown_week6.png) 
 
+Week 3:
+<img width="674" alt="Burndown_Apr21" src="https://user-images.githubusercontent.com/67121429/164553348-2b55a083-d631-4f30-9b38-950ab1408b0a.png">
+
 High-level planning Gantt Chart:
 
 ![Week 1 Burndown](https://github.com/CaseyMiddleton/FSE_project/blob/main/images/ScraPy%20Gantt%20Chart%20(16Mar).png)
