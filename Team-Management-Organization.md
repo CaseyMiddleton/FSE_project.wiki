@@ -6,6 +6,8 @@ Our team is using a Slack channel to communicate, a GitHub repository to organiz
 
 Work has been distributed by 1 team member completing the essay each week and the remaining 3 team members doing the essay reviews for that week. For homework assignments, team members have split up work by delegating specific tasks to divide and conquer the overall work.
 
+Much of our programming was done in pairs, so commit histories do not fully reflect all individuals who contributed work. 
+
 ### Casey
 Figured out Twitter API, how to make API calls, made a python script to format query terms, send request to Twitter API, and receive and parse the response from the API along with unit tests for all of these python functions.
 
