@@ -13,7 +13,7 @@ Figured out Twitter API, how to make API calls, made a python script to format q
 Initialized and setup Django link to Heroku. Performed all Django trouble-shooting to ensure website functions, and setup required packages. Linked python Twitter API calls into django and website architecture. 
 
 ### Nick
-Initialized and setup Django link to Heroku. Performed all Django trouble-shooting to ensure website functions, and setup required packages. Linked python Twitter API calls into django and website architecture. 
+Initialized and setup Django link to Heroku. Performed all Django trouble-shooting to ensure website functions, and setup required packages. Linked python Twitter API calls into django and website architecture. Developed Postgres database.
 
 ### Ponder
 Made the gantt chart, developed initial html homepage and file architecture, developing front end setup, integrated pytest into repo, added automatic GitHub Action workflow that builds and tests the application.
