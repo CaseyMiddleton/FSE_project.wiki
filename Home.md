@@ -15,3 +15,6 @@ We are developing a web app that allows users to access the Twitter API for simp
 
 Use the sidebar to the right to navigate the wiki. 
 
+## System Architecture
+<img width="872" alt="architecture" src="https://user-images.githubusercontent.com/67121429/166063141-4e245445-149c-4ac1-a546-bde9998c2902.png">
+
